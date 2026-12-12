@@ -1,5 +1,5 @@
-# Useful AI Content
-A consolidated list of learning resources for AI. Starting with AI Infrastructure.
+# Useful Learning Resources
+A consolidated list of useful learning resources across topics.
 
 ## AI Infrastructure
 
